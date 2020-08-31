@@ -23,3 +23,9 @@ which exists alongside more traditional methods.
 We simply wish to broaden the craft of music distribution and fan engagement, so
 that it may provide value to musicians typically left behind in today's music
 business.
+
+### The Problem With "DSPs"
+
+Digital service providers - labeled as *DSPs* in today's music industry lingo - 
+offer one crucial music consumption feature that earlier approaches in the
+digital audio space lacked. 
