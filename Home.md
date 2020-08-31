@@ -1,8 +1,11 @@
-#hyperMUSIC
+# hyperMUSIC
 
 <img src="https://raw.githubusercontent.com/SacredData/HyperMusic/master/docs/hypermusic.png" width=300></img>
 
 > Rebooting music distribution for the 21st century.
+
+hyperMUSIC is a new set of standards, tools, and workflows for online music
+distribution, favoring a decentralized full-ownership approach.
 
 ## Background
 
