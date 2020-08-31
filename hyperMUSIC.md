@@ -1,5 +1,7 @@
 > Rebooting music distribution for the 21st century.
 
+![](/hypermusic.png)
+
 Recorded music has changed.
 
 hyperMUSIC is an effort to acknowledge, embrace, and cater to exciting new
