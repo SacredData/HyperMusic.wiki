@@ -1,4 +1,3 @@
-# hyperMUSIC
 > Rebooting music distribution for the 21st century.
 
 Recorded music has changed.
