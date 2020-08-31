@@ -1,6 +1,6 @@
-> Rebooting music distribution for the 21st century.
+<img src="https://raw.githubusercontent.com/SacredData/HyperMusic/master/docs/hypermusic.png" width=300></img>
 
-![](/hypermusic.png)
+> Rebooting music distribution for the 21st century.
 
 Recorded music has changed.
 
