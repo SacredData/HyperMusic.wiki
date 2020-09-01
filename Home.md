@@ -4,8 +4,8 @@
 
 > Rebooting music distribution for the 21st century.
 
-hyperMUSIC is a new set of standards, tools, and workflows for online music
-distribution, favoring a decentralized full-ownership approach.
+hyperMUSIC is a set of standards, tools, and workflows for online music
+distribution, favoring a decentralized and full-ownership approach.
 
 ## Background
 
